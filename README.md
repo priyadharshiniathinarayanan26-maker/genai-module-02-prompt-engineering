@@ -5,8 +5,5 @@
 ## Key Highlights
 - Zero-shot, Few-shot, Role-based, and Constrained prompting
 - Structured outputs (JSON) for summarization, classification, and extraction
-- Reusable AI Productivity Toolkit workflows
-
-## Google Colab Notebook
-- Add your `Module_02_Prompt_Engineering.ipynb` link here after session run & sharing.
-- 
+- Reusable AI Productivity Toolkit workflow
+https://colab.research.google.com/drive/1xwpKPdBW4wCWBMbtSvg9NJh5eHfp3hDp
